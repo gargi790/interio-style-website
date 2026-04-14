@@ -1,0 +1,59 @@
+ .hero {
+      background: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') no-repeat center center/cover;
+      height: 90vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+    }
+    .category-img {
+      height: 150px;
+      object-fit: cover;
+    }
+/*for shop.html*/
+.hero2{
+      background: url('https://i.pinimg.com/736x/80/80/4f/80804f7a64003a834e8c8964354ea5ad.jpg') no-repeat center center/cover;
+      height: 90vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+    }
+ /*lamp.html*/
+ .product-card{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+ }
+ .product-img{
+    height: 250px;
+    object-fit: cover;
+ }
+.card-body{
+   flex-grow: 1;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+ }
+ /*css for logo*/
+ .outer-logo{
+   width: 100px;
+   height: 100px;
+   border-radius: 70px;
+   position:absolute;
+   left: 20;
+   z-index: 9999;
+   max-height: 100px;
+   transform: translateY(-40px);
+ }
+ /*css for about us page*/
+   .about-heading {
+    font-size: 48px;
+    font-weight: 900;
+    color: #000;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 4px solid #ff9900;
+}
